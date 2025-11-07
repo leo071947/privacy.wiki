@@ -1,9 +1,9 @@
 Privacy Policy for Math Munchkins Last Updated: August 11, 2025
 
-Introduction Welcome to 123playtime! This privacy policy outlines how we handle your information. Rest assured: 123playtime is a fully offline application that does not collect, store, transmit, or process any personal data whatsoever.
+Introduction Welcome to Math Munchkins! This privacy policy outlines how we handle your information. Rest assured: 123playtime is a fully offline application that does not collect, store, transmit, or process any personal data whatsoever.
 
 Data Collection
-123playtime does not collect any user information.
+Math Munchkins does not collect any user information.
 
 The app operates entirely offline and requires no internet connectivity.
 
@@ -17,7 +17,7 @@ Zero data sharing occurs.
 
 No third parties (including advertisers or analytics services) receive any information because none exists.
 
-Permissions 123playtime does not require device permissions (e.g., camera, contacts, storage) as it does not interact with user data or system functions.
+Permissions Math Munchkins does not require device permissions (e.g., camera, contacts, storage) as it does not interact with user data or system functions.
 
 Children’s Privacy The app is safe for all ages as it gathers no information from users of any age.
 
