@@ -1,6 +1,6 @@
 Privacy Policy for Calculator: Multi calculator Last Updated: August 11, 2025
 
-Introduction Welcome to Calculator: Multi calculator! This privacy policy outlines how we handle your information. Rest assured: 123playtime is a fully offline application that does not collect, store, transmit, or process any personal data whatsoever.
+Introduction Welcome to Calculator: Multi calculator! This privacy policy outlines how we handle your information. Rest assured: Calculator: Multi calculator is a fully offline application that does not collect, store, transmit, or process any personal data whatsoever.
 
 Data Collection
 Calculator: Multi calculator does not collect any user information.
