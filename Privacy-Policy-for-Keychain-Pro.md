@@ -21,4 +21,4 @@ This Privacy Policy applies to the iOS version of KeyChain Pro only.
 ### 4. Contact Us
 
 If you have questions, please contact us.
-email：lei071947@gmail.com
+Email：lei071947@gmail.com
