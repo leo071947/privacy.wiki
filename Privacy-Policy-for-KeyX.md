@@ -1,6 +1,6 @@
 ## English
 
-This Privacy Policy applies to the iOS version of KeyChain Pro only.
+This Privacy Policy applies to the iOS version of KeyX only.
 
 ### 1. Information We Process
 
