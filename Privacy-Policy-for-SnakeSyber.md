@@ -1,5 +1,5 @@
 ### 1. Overview
-We value your privacy. This policy explains how NumSnake handles information when you use the app.
+We value your privacy. This policy explains how SnakeSyber handles information when you use the app.
 
 ### 2. Information We Process
 - Local gameplay data: stage progress, best score, and basic settings (stored on your device).  
