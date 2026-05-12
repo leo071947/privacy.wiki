@@ -14,7 +14,6 @@ PiinTalk - Talk with Chinese ("we", "us", or "our") is committed to protecting y
 We use **Google AdMob** to display advertisements. AdMob may collect and use certain data (such as your device's advertising ID) to show personalized ads. For more information, please visit [Google's Privacy & Terms](https://policies.google.com/privacy).
 
 ### Permissions
-- **Microphone:** To allow you to practice Chinese pronunciation.
 - **Internet:** To load advertisements via AdMob.
 
 ### Contact Us
