@@ -1,14 +1,14 @@
 ### Introduction
 
-TangBaoStudio ("we", "our", or "us") operates the FindIt mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App.
+TangBaoStudio ("we", "our", or "us") operates the ZipFold mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App.
 
 ### Information We Do NOT Collect
 
-FindIt is designed with your privacy in mind. **We do not collect, store, or transmit any personal information.** All data you create within the App — including your home layout, room configurations, item lists, and preferences — is stored **locally on your device only**.
+ZipFold is designed with your privacy in mind. **We do not collect, store, or transmit any personal information.** All data you create within the App — including your home layout, room configurations, item lists, and preferences — is stored **locally on your device only**.
 
 Specifically:
 
-- **No account registration** — You do not need to create an account to use FindIt.
+- **No account registration** — You do not need to create an account to use ZipFold.
 - **No cloud sync** — All data stays on your device. We do not have access to your inventory data.
 - **No analytics SDK** — We do not integrate third-party analytics or tracking tools.
 - **No location data** — We do not access your device location.
