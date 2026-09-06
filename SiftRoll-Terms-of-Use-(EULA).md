@@ -1,65 +1,69 @@
-# SiftRoll Terms of Use (EULA)
+# SiftRoll Privacy Policy
 
 **Effective date:** [2026-09-06 / replace with the date you publish]
 
-These Terms of Use ("Terms") govern your use of the SiftRoll mobile application (the "App") provided by TangBaoStudio ("we", "us").
+This privacy policy explains how SiftRoll ("we", "us", or "our") handles information when you use the SiftRoll iOS app (the "App").
 
-By downloading or using the App, you agree to these Terms. If you do not agree, do not use the App.
+SiftRoll is designed to be **local-first**: photo scanning, analysis, sorting, and deleting all happen on your own device. We do not operate accounts, cloud sync, or analytics servers for the App.
 
-## 1. License
+## 1. Information we do not collect
 
-We grant you a limited, non-exclusive, non-transferable, revocable license to use the App on Apple-branded devices you own or control, subject to these Terms and Apple's App Store Terms of Service.
+We do not:
 
-## 2. Use of the App
+- collect, upload, or store your photos or videos on any server;
+- create an account or collect your name, email, or phone number;
+- use advertising or ad-tracking SDKs;
+- sell or share personal data with third parties;
+- track you across other apps or websites.
 
-- The App helps you scan, organize, and clean photos stored on your device.
-- All processing happens locally on your device. The App does not upload your photos or require an account.
-- You are responsible for reviewing cleanup suggestions before confirming any deletion. Deleted photos move to the system "Recently Deleted" album and can be recovered for up to 30 days.
+The App declares **"No Data Collected"** in the App Store privacy label and includes an Apple privacy manifest with no collected-data types.
 
-## 3. Purchases and subscriptions
+## 2. Access to your photo library
 
-- "SiftRoll Pro" may be offered as auto-renewing subscriptions (weekly/yearly) or a one-time lifetime purchase, processed by Apple.
-- Payment is charged to your Apple ID account at confirmation of purchase.
-- Subscriptions auto-renew unless auto-renewal is turned off at least 24 hours before the end of the current period. Renewal charges occur within 24 hours before the current period ends.
-- You can manage or cancel subscriptions in your Apple ID account settings ("Settings → [your name] → Subscriptions").
-- Where a free trial is offered, you can cancel anytime during the trial without charge; unused trial time is forfeited if you purchase before it ends.
-- One-time (lifetime) purchases do not auto-renew.
-- Restore Purchases is available to restore entitlements after reinstall or on a new device.
-- Prices are shown in the App before purchase and may vary by region. We may change prices for new purchases; existing subscriptions continue at the price agreed at purchase until canceled or renewed at a changed price with prior notice where required by law.
+To scan, organize, and clean your photo library, the App asks for access to your photos. This access is used **only on your device**:
 
-## 4. Acceptable use
+- **Full access (recommended):** lets the App scan the whole library so it can find duplicates, similar photos, screenshots, blurry shots, and large files.
+- **Limited access:** if you grant access to only some photos, the App can only work with the photos you selected.
 
-You agree not to misuse the App, attempt to reverse engineer it, or interfere with Apple's services used by the App.
+You can change or revoke photo access at any time in **Settings → Privacy & Security → Photos** on your device.
 
-## 5. Disclaimer of warranties
+## 3. Deleting and organizing photos
 
-The App is provided "as is" without warranties of any kind, to the maximum extent permitted by law. Cleanup suggestions are automated heuristics; final decisions about deleting photos are always yours.
+- When you confirm a cleanup, photos are deleted through Apple's Photos framework and move to the system **Recently Deleted** album, where they can be recovered for 30 days.
+- Organizing actions (for example, archiving photos into albums) only add photos to albums you choose; they never delete the originals.
+- SiftRoll never performs automatic deletion. Every delete requires your confirmation.
 
-## 6. Limitation of liability
+## 4. Data stored on your device
 
-To the maximum extent permitted by law, we are not liable for indirect, incidental, or consequential damages, including loss of data, arising from your use of the App. You remain responsible for maintaining your own backups (for example, iCloud or another backup service).
+SiftRoll stores limited data locally on your device:
 
-## 7. Changes
+- scan results used to show cleanup suggestions;
+- your cleanup/activity history (used for the "Activity" screen);
+- app preferences (for example, swipe pause interval).
 
-We may update these Terms from time to time. Continued use of the App after changes take effect means you accept the updated Terms.
+This data never leaves your device. You can erase all scan results and activity at any time from **Profile → Privacy → Erase All Local Data**. Uninstalling the App removes this locally stored data.
 
-## 8. Contact
+## 5. Purchases and subscriptions
+
+Optional "SiftRoll Pro" purchases (weekly or yearly auto-renewing subscriptions, and a one-time lifetime purchase) are processed entirely by **Apple / App Store** through StoreKit:
+
+- We do not receive or store your payment card, Apple ID password, or other payment details.
+- Transaction validation is performed by Apple; SiftRoll does not operate a server and does not see your receipts beyond the entitlement status Apple returns on your device.
+- Subscriptions auto-renew until canceled. You can manage or cancel them at any time in **Settings → [your name] → Subscriptions** on your device.
+- If you reinstall the App or switch devices, use **Restore Purchases** to restore your entitlements.
+- Our Terms of Use (EULA) are available at: https://github.com/leo071947/privacy/wiki/SiftRoll-Terms-of-Use-(EULA)
+
+## 6. Children
+
+The App is rated 4+ and is not directed to children under 13 (or the applicable minimum age in your region). We do not knowingly collect personal information from children.
+
+## 7. Changes to this policy
+
+We may update this policy from time to time. If we make material changes, we will update the "Effective date" above and, where appropriate, notify you within the App before the change takes effect.
+
+## 8. Contact us
+
+If you have questions about this policy or the App, contact us at:
 
 - Email: lei071947@gmail.com
 - Developer: TangBaoStudio
-
----
-
-**日本語版（参考）**
-
-本利用規約は、SiftRollアプリ（以下「本アプリ」）の利用条件を定めるものです。本アプリをダウンロードまたは利用することで、本規約に同意したものとみなされます。
-
-- 本アプリは端末内の写真をスキャン・整理・削除するためのツールです。写真のアップロードやアカウント登録は不要です。
-- 削除は必ずお客様の確認後に実行され、写真は「最近削除した項目」に移動します（30日以内に復元可能）。
-- 「SiftRoll Pro」は、週次・年次の自動更新サブスクリプションまたは一回限りの買い切りとして、Appleが決済を処理します。
-- サブスクリプションは、現在の期間終了の24時間以上前に自動更新をオフにしない限り自動更新されます。更新料金は期間終了前24時間以内に請求されます。
-- 解約・管理は端末の「設定 → [お名前] → サブスクリプション」から行えます。
-- 無料トライアル期間中はいつでも解約でき、トライアル終了前に購入した場合、残りのトライアル期間は失効します。
-- 買い切りは自動更新されません。再インストール時は「購入を復元」をご利用ください。
-- 価格は購入前にアプリ内で表示されます。地域によって異なる場合があります。
-- 本アプリは「現状有姿」で提供されます。整理候補は自動判定であり、削除の最終判断はお客様にあります。データ損失については、お客様自身のバックアップ（iCloud等）をご利用ください。
