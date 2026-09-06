@@ -51,7 +51,6 @@ Optional "SiftRoll Pro" purchases (weekly or yearly auto-renewing subscriptions,
 - Transaction validation is performed by Apple; SiftRoll does not operate a server and does not see your receipts beyond the entitlement status Apple returns on your device.
 - Subscriptions auto-renew until canceled. You can manage or cancel them at any time in **Settings → [your name] → Subscriptions** on your device.
 - If you reinstall the App or switch devices, use **Restore Purchases** to restore your entitlements.
-- Our Terms of Use (EULA) are available at: [{{EULA_URL}}].
 
 ## 6. Children
 
