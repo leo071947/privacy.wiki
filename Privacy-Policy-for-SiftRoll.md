@@ -65,9 +65,4 @@ We may update this policy from time to time. If we make material changes, we wil
 
 If you have questions about this policy or the App, contact us at:
 
-- Email: {{contact_email}}
-- Developer: {{developer_legal_name}}
-
----
-
-*English version note: this English text is the reference version for the App Store listing. Japanese and Chinese versions are provided for convenience.*
+- Email: lei071947@gmail.com
