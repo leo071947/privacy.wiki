@@ -1,6 +1,6 @@
 # SiftRoll Privacy Policy
 
-**Effective date:** [2026-09-06 / replace with the date you publish]
+**Effective date:** [2026-09-06]
 
 This privacy policy explains how SiftRoll ("we", "us", or "our") handles information when you use the SiftRoll iOS app (the "App").
 
