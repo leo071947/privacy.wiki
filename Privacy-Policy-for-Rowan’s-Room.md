@@ -1,5 +1,3 @@
-# Rowan’s Room Privacy Policy
-
 Last updated December 10, 2026.
 
 ## What stays on your device
